@@ -22,7 +22,7 @@
 <p class="meta">
   <strong>App:</strong> Minfinity ERP (Android package <code>in.interior_erp.app</code>)<br>
   <strong>Developer:</strong> Minute Designs<br>
-  <strong>Last updated:</strong> 7 November 2026
+  <strong>Last updated:</strong> 17 December 2026
 </p>
 
 <p>This Privacy Policy explains how the Minfinity ERP mobile application ("the App", "we", "us") collects, uses, stores and shares information when you use it. The App is a business tool for employees and authorised users of organisations that subscribe to Minfinity ERP. By using the App, you agree to the practices described here.</p>
@@ -34,14 +34,14 @@
   </thead>
   <tbody>
     <tr>
-      <td>Account and profile information</td>
-      <td>Name, email address / username, password (sent securely for login only), phone number, address (street, city, district, state, zip code), role, employee ID, company, branch and department.</td>
+      <td>Account and login information</td>
+      <td>Name, work email address, mobile number, password (sent securely for login only), address (street, city, district, state, zip code), role, employee ID, company, branch and department. You sign in by typing either your registered email address or your registered 10-digit mobile number, together with your password. The App does not read your device phone number, SIM card, SMS messages, or call log.</td>
       <td>To sign you in, show your profile, and display data relevant to your organisation and role.</td>
     </tr>
     <tr>
-      <td>Precise location</td>
-      <td>GPS coordinates captured only at the moment you tap to check in / check out for attendance, add a travel bill entry, or save the location of a lead or site visit. Location is <strong>not</strong> collected in the background.</td>
-      <td>To verify attendance, calculate and record travel expenses, and record customer site locations.</td>
+      <td>Precise location, including in the background</td>
+      <td>GPS latitude and longitude, location accuracy, the time of each point, and distance travelled. This is collected (1) when you check in or check out, (2) about every 30 seconds while you are checked in, including when the App is closed, in the background, or not in use, and (3) at the moment you add a travel bill or save a lead or site-visit location. Route collection stops when you check out, end your day, or log out. It is not collected when you are not checked in.</td>
+      <td>To verify attendance and to record and display your work route for that day.</td>
     </tr>
     <tr>
       <td>Photos and camera</td>
@@ -55,78 +55,92 @@
     </tr>
     <tr>
       <td>Business and HR data</td>
-      <td>Attendance records, leave requests, payslips, loans, assets, travel bills, customers, vendors, leads, site visits, deals, projects, daily reports, vouchers and reports that you view or enter.</td>
+      <td>Attendance records, work routes, leave requests, payslips, loans, assets, travel bills, customers, vendors, leads, site visits, deals, projects, daily reports, vouchers and reports that you view or enter.</td>
       <td>To provide the ERP features of the App.</td>
     </tr>
     <tr>
       <td>Notifications</td>
-      <td>In-app notifications for your account, delivered over a secure real-time connection to your organisation's Minfinity ERP server.</td>
-      <td>To inform you about approvals, assignments and other activity relevant to you.</td>
+      <td>A notification shown on your device while attendance location tracking is active, and in-app notifications for your account, delivered over a secure real-time connection to your organisation's Minfinity ERP server.</td>
+      <td>To show you when your work route is being recorded, and to inform you about approvals, assignments and other activity relevant to you.</td>
     </tr>
     <tr>
       <td>App preferences</td>
-      <td>Login session token, selected company, theme and app icon preference, stored locally on your device.</td>
-      <td>To keep you signed in and remember your settings.</td>
+      <td>Login session token, selected company, theme and app icon preference, stored locally on your device. Location points that have not yet been uploaded may also be stored temporarily on the device.</td>
+      <td>To keep you signed in, remember your settings, and upload your route when a connection is available.</td>
     </tr>
   </tbody>
 </table>
 
-<p>We do <strong>not</strong> collect your contacts, SMS, call logs, microphone audio, or advertising identifiers. The App does not contain advertisements or third-party analytics / tracking SDKs.</p>
+<p>We do <strong>not</strong> collect your contacts, SMS, call logs, microphone audio, device phone number, or advertising identifiers. The App does not contain advertisements or third-party analytics / tracking SDKs. Your mobile number is used only as a login identifier that you type yourself.</p>
 
 <h2>2. Permissions used</h2>
 <ul>
-  <li><strong>Location (fine and coarse)</strong> – used only while the App is open and only when you perform an action that needs it (attendance check-in / check-out, travel bills, saving a lead or site-visit location).</li>
+  <li><strong>Location (precise and approximate)</strong> – while the App is in use, for attendance check-in and check-out, travel bills, saving a lead or site-visit location, and showing your route on the map.</li>
+  <li><strong>Background location ("Allow all the time")</strong> – while you are checked in, to keep recording your work route about every 30 seconds when the App is closed, in the background, or not in use. If you allow location only while the App is open, the route is recorded only during that time.</li>
+  <li><strong>Notifications</strong> – to show a persistent notification while attendance location tracking is active, so you can see that collection is on.</li>
   <li><strong>Camera</strong> – to take photos you choose to attach to records.</li>
-  <li><strong>Internet and network state</strong> – to communicate with your organisation's Minfinity ERP server.</li>
+  <li><strong>Internet and network state</strong> – to communicate with your organisation's Minfinity ERP server and to upload location points.</li>
   <li><strong>Storage (Android 12 and below only)</strong> – to let you select files to upload on older Android versions.</li>
 </ul>
-<p>On newer Android versions, photos are selected through the Android system photo picker, so the App does not request broad access to your photos, videos or storage. You can revoke any permission at any time from your device settings; some features may then stop working.</p>
+<p>On newer Android versions, photos are selected through the Android system photo picker, so the App does not request broad access to your photos, videos or storage. You can revoke any permission at any time from your device settings. If you deny location, or choose not to allow it all the time, attendance check-in and route recording may be limited or may work only while the App is open.</p>
 
-<h2>3. Third-party services</h2>
+<h2>3. Location collected in the background</h2>
+<p>This App collects precise location data to record attendance check-in and check-out, and to build your work route about every 30 seconds while you are checked in — <strong>even when the App is closed or not in use</strong>.</p>
 <ul>
-  <li><strong>OpenStreetMap</strong> – map tiles on lead and site-visit screens are loaded from OpenStreetMap (<code>tile.openstreetmap.org</code>). When a map is displayed, your device's IP address and the map area being viewed are sent to OpenStreetMap. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a>.</li>
+  <li><strong>What is collected:</strong> GPS latitude and longitude, location accuracy, the time of each point, and the distance travelled. These points are linked to your user account, your organisation, and the attendance date.</li>
+  <li><strong>When it is collected:</strong> only during an active attendance day, starting when you are checked in and stopping when you check out, end your day, or log out. Location for the work route is not collected overnight or while you are not checked in.</li>
+  <li><strong>How you are told:</strong> before background location is requested, the App explains this use. While collection is running, Android shows a persistent notification that attendance location tracking is active.</li>
+  <li><strong>Where it is stored:</strong> points may be kept temporarily on your device if they cannot be uploaded immediately (and are deleted from the device after at most 7 days). They are then sent over an encrypted connection (HTTPS) to your organisation's Minfinity ERP server and stored there as part of your attendance and route record.</li>
+  <li><strong>Who can see it:</strong> you can view your own route. Authorised users in your organisation, such as HR, managers and administrators, can view employee routes according to their role. We do not sell location data, we do not use it for advertising, and we do not share it with data brokers.</li>
+  <li><strong>How to stop it:</strong> check out or end your day, log out, turn off device location, or deny location permission (including choosing "While using the app" instead of "Allow all the time"). You can change this at any time in your device settings.</li>
+</ul>
+
+<h2>4. Third-party services</h2>
+<ul>
+  <li><strong>OpenStreetMap</strong> – map tiles on lead, site-visit and route screens are loaded from OpenStreetMap (<code>tile.openstreetmap.org</code>). When a map is displayed, your device's IP address and the map area being viewed are sent to OpenStreetMap. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a>.</li>
+  <li><strong>OpenStreetMap Nominatim</strong> – when a route is shown, place names may be looked up by sending the latitude and longitude of points on that route to <code>nominatim.openstreetmap.org</code>. This is used only to label the map. It is governed by the same <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a>.</li>
   <li><strong>Google Maps</strong> – when you tap "Directions" or "View on map", the site address or coordinates are opened in the Google Maps app or website, which is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
 </ul>
 
-<h2>4. How we use information</h2>
+<h2>5. How we use information</h2>
 <ul>
-  <li>To authenticate you and provide access to your organisation's ERP data.</li>
-  <li>To record attendance, leave, travel expenses, site visits and other HR / business transactions.</li>
-  <li>To display dashboards, reports and notifications to authorised users within your organisation.</li>
+  <li>To authenticate you with your work email address or registered mobile number and password, and to provide access to your organisation's ERP data.</li>
+  <li>To record attendance, your work route while you are checked in (including in the background), leave, travel expenses, site visits and other HR / business transactions.</li>
+  <li>To display dashboards, routes, reports and notifications to you and to authorised users within your organisation.</li>
   <li>To maintain the security, reliability and proper functioning of the service.</li>
 </ul>
 <p>We do not sell your personal data and we do not use it for advertising.</p>
 
-<h2>5. How information is shared</h2>
-<p>Data you enter in the App is sent over encrypted connections (HTTPS) to, and stored on, the Minfinity ERP servers used by your organisation. It is visible to your employer and to authorised users within your organisation according to their roles (for example HR, managers or administrators). We do not share your data with third parties except:</p>
+<h2>6. How information is shared</h2>
+<p>Data you enter in the App, including your mobile number used to sign in and your location route, is sent over encrypted connections (HTTPS) to, and stored on, the Minfinity ERP servers used by your organisation. It is visible to your employer and to authorised users within your organisation according to their roles (for example HR, managers or administrators). We do not share your data with third parties except:</p>
 <ul>
   <li>with service providers that host and operate our servers on our behalf, under confidentiality obligations;</li>
-  <li>the third-party map services described in section 3;</li>
+  <li>the third-party map and place-name services described in section 4, which receive map-view data and, when a route is displayed, coordinates used to look up place names;</li>
   <li>when required by law, court order or a government authority;</li>
   <li>to protect the rights, property or safety of our users, our customers or the public.</li>
 </ul>
 
-<h2>6. Data security</h2>
+<h2>7. Data security</h2>
 <p>We use reasonable technical and organisational measures to protect your information, including encrypted transmission, role-based access control and authenticated API access. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
 
-<h2>7. Data retention</h2>
-<p>Business records (such as attendance, payroll and financial records) are retained for as long as your organisation's account is active, or as long as required by your organisation and applicable laws. Data stored locally on your device is removed when you log out or uninstall the App.</p>
+<h2>8. Data retention</h2>
+<p>Business records (such as attendance, work routes, payroll and financial records) are retained for as long as your organisation's account is active, or as long as required by your organisation and applicable laws. Location points waiting to upload are stored on your device for at most 7 days and are then deleted from the device. Other data stored locally on your device, including your login session, is removed when you log out or uninstall the App. Route history that has already been uploaded remains on your organisation's Minfinity ERP server with your attendance records.</p>
 
-<h2>8. Your rights and account deletion</h2>
+<h2>9. Your rights and account deletion</h2>
 <p>Accounts in the App are created and managed by your organisation's administrator. You may request access to, correction of, or deletion of your personal data and account by:</p>
 <ul>
   <li>contacting your organisation's Minfinity ERP administrator, or</li>
-  <li>emailing us at <a href="mailto:helpdesk.minutedesigns@gmail.com?subject=Account%20deletion%20request">helpdesk.minutedesigns@gmail.com</a> with the subject "Account deletion request" and your registered email / employee ID.</li>
+  <li>emailing us at <a href="mailto:helpdesk.minutedesigns@gmail.com?subject=Account%20deletion%20request">helpdesk.minutedesigns@gmail.com</a> with the subject "Account deletion request" and your registered email, mobile number, or employee ID.</li>
 </ul>
 <p>We will process verified requests within 30 days. When an account is deleted, the associated personal data is deleted or anonymised, except for records your organisation must retain by law (for example tax, payroll or accounting records).</p>
 
-<h2>9. Children's privacy</h2>
+<h2>10. Children's privacy</h2>
 <p>The App is a business application intended for working adults. It is not directed to children under 18, and we do not knowingly collect personal data from children.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with a new "Last updated" date. Continued use of the App after changes means you accept the updated policy.</p>
 
-<h2>11. Contact us</h2>
+<h2>12. Contact us</h2>
 <p>If you have any questions about this Privacy Policy, please contact:</p>
 <p>
   <strong>Minute Designs</strong><br>
